@@ -1,7 +1,7 @@
 {
-  "execution_timestamp_utc": "2026-12-03T04:09:14.004827+00:00",
-  "ts_log_path": "replication/logs/verbose_m06_polyglot_sensitivity_and_tooling_20261203_040852.log",
-  "elapsed_sec": 21.62,
+  "execution_timestamp_utc": "2026-12-03T04:50:55.573008+00:00",
+  "ts_log_path": "replication/logs/verbose_m06_polyglot_sensitivity_and_tooling_20261203_045034.log",
+  "elapsed_sec": 20.86,
   "input_ledger_sha256": "88528df70a9e7b276d31e0808d14fe4056b99052c0f692c6c6ba7dbdc4f8b7db",
   "cohort_hygiene": {
     "excluded_doc_tutorial_repos": [

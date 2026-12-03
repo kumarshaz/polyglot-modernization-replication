@@ -5,12 +5,12 @@
     {
       "relative_path": "POLYGLOT_MODERNIZATION_REPORT.md",
       "bytes": 50147,
-      "sha256": "cd34f669b081321659b71f658bed746f280a14227a84f2008cb5f919bf8a3ce6"
+      "sha256": "921b8744c81002a14ac31cf3d29e776ceb0b7287d4747c856eeacd04acd45520"
     },
     {
       "relative_path": "attrition_summary.json",
       "bytes": 3659,
-      "sha256": "6337f1da4f51bcfb95ed9c26fc107f1059621965ff184fa4de7bd4327f723704"
+      "sha256": "d9070edef5f2c74fafa423a1312e46d9bc4448ad0f8e62518ed9db1ad3e5b550"
     },
     {
       "relative_path": "data_tables/polyglot_bugfix_mechanisms_ledger.csv",
@@ -110,12 +110,12 @@
     {
       "relative_path": "polyglot_sensitivity_and_tooling_summary.json",
       "bytes": 356873,
-      "sha256": "52c7388235e80e4f751f330ab3b7eec342d8396bbada8a126c6afbd9a1affa65"
+      "sha256": "3d7f6f9723135e14382d334a6c494c0002b222584d1f89986303e8c4077ca7d5"
     },
     {
       "relative_path": "polyglot_statistical_synthesis.json",
       "bytes": 1592524,
-      "sha256": "04ea0e6d437e1b03214c867ef7da442e256c92d01b6f8368602522f931372640"
+      "sha256": "9c498b38027416b41af30d415c8d26ac9af604c565bccf050efb50aca5cca588"
     },
     {
       "relative_path": "polyglot_szz_summary.json",

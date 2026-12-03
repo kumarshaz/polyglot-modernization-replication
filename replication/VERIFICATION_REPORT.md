@@ -10,7 +10,7 @@ last_updated: "2026-12-03"
 
 # Open-Science Verification Certificate (181-Repo Package)
 
-- **Verified Timestamp (UTC):** `2026-12-03T04:49:30Z`
+- **Verified Timestamp (UTC):** `2026-12-03T04:51:50Z`
 - **Result:** **`21 / 21` PASSED (`0` Failed)**
 - **Mode:** Strict Offline Audit (Zero Network Calls, Zero API Keys, Zero Synthetic Data)
 
@@ -36,4 +36,4 @@ last_updated: "2026-12-03"
 | `Part2 RQ4 AgenticFlict (4,708 Repos, 12,564 PRs: 40.87% vs 22.13%, OR~2.322), AgenticPRs FE (n=16,214, G=60), & Force-Push FE (OR~0.555, Cold~0.291)` | **PASS** | `AgenticFlict_OR=2.322 TQ_adapted=0.9818 assert6=0.8715 FP_All=0.5549 FP_Cold=0.291` |
 | `Part2 m03b Line-Blame Calibration (N=240, 110 Repos: 30.83% Strict, 42.50% +-5L, 57.50% FP) & m06 Other-Java (30/30 Excl. hmislk/hmis)` | **PASS** | `m03b=(74/240 [25.33,36.94]%, prox5=102, fp=138, repos=110) OtherJava=30` |
 | `Part3 Static AST Zero-Fabrication Scan Across replication/**/*.py` | **PASS** | `scanned=25 violations=[]` |
-| `Part4 Exhaustive Zero-Leakage Scan (Private Paths, Workspace Refs & Zone Identifiers)` | **PASS** | `scanned=70 agents_md=False hits=[]` |
+| `Part4 Exhaustive Zero-Leakage Scan (Private Paths, Workspace Refs & Zone Identifiers)` | **PASS** | `scanned=71 agents_md=False hits=[]` |

@@ -11,7 +11,7 @@ last_updated: "2026-12-03"
 
 # Track 2 Polyglot Modernization & Compiler Shields: Statistical Synthesis Report
 
-- **Generated (UTC):** `2026-12-03T04:08:51Z`
+- **Generated (UTC):** `2026-12-03T04:50:33Z`
 - **Primary Cohort Hygiene (`uncensored_30d == 1` + Clean Source Cohort):** `20,914` clean retained / `23,104` raw ledger rows (`1` censored excluded; `1,946` non-source `src_files_count==0` excluded; `186` human-baseline bots excluded; `57` docs/tutorial repo PRs excluded)
 - **Multiple-Testing Control:** Benjamini-Hochberg FDR across `169` hypotheses (`37` with `q < 0.05`, `34` with `q < 0.01`)
 
