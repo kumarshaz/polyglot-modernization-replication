@@ -1,0 +1,59 @@
+{
+  "title": "Replication Package and Empirical Dataset: Mirages of Language and Compiler Shields: Polyglot Failure Physics, Monorepo Scale, and AI Coding-Agent Reliability",
+  "upload_type": "dataset",
+  "version": "1.0.0",
+  "publication_date": "2026-12-02",
+  "license": "apache-2.0",
+  "access_right": "open",
+  "creators": [
+    {
+      "name": "Kumar, Shashi Nath",
+      "orcid": "0009-0001-2864-4241"
+    }
+  ],
+  "description": "<p>Open-science replication package and derived enrichment dataset accompanying <em>Mirages of Language and Compiler Shields: Polyglot Failure Physics, Monorepo Scale, and AI Coding-Agent Reliability</em> (Zenodo DOI: Pending Zenodo Deposit (to be stamped at Gate 7B)).</p><p><strong>Three-Scale Empirical Scope (Zero Synthetic Data):</strong> Anchored on <code>4,708</code> global <code>AgenticFlict</code> repositories (<code>12,564</code> PRs), <code>181 / 181</code> locally cloned and <code>HEAD</code>-fingerprinted bare-git repositories (<code>23,104</code> raw / <code>20,914</code> clean primary calendar-uncensored 30-day PRs across <code>AIDev</code>, <code>BareGit_SameWindow_Human</code>, <code>AgenticPRs</code>, <code>AgenticFlict</code>, <code>CodAGE</code>, and <code>SWE-PolyBench</code>; <code>8,783</code> clean target-language PRs; <code>4,719</code> locally classified target-language bugfix diffs; <code>16,236</code> clean matched <code>AgenticPRs</code> test-quality evaluations; <code>2,437</code> clean reviewed <code>AIDev</code> rework PRs), and a <code>110</code>-repository <code>N = 240</code> round-robin bounded line-level <code>git blame</code> audit (plus <code>30</code> non-<code>hmislk/hmis</code> Java agent sensitivity checks).</p><p><strong>Deliverables:</strong> Exports SHA-256 checksummed CSV enrichment ledgers, sanitized JSON summaries, and Markdown audit reports alongside standalone Python pipelines (<code>m00</code>–<code>m06</code>), zero-API Mode B dataset hydration scripts, four 300-DPI figures, Classic Academic SSRN PDF compilation scripts, and a 1-command offline verification harness (<code>python3 replication/run_replication.py</code>).</p>",
+  "keywords": [
+    "polyglot software modernization",
+    "AI coding agents",
+    "compiler shields",
+    "selection bias",
+    "architectural fitness functions",
+    "ArchUnit",
+    "NetArchTest",
+    "SZZ defect attribution",
+    "Simpson's paradox",
+    "monorepo scale",
+    "dependency injection drift",
+    "Rust concurrency",
+    "git blame calibration",
+    "empirical software engineering",
+    "open science replication package"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24641064",
+      "relation": "isRelatedTo",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7766039",
+      "relation": "isRelatedTo",
+      "resource_type": "publication-workingpaper"
+    },
+    {
+      "identifier": "10.5281/zenodo.24452362",
+      "relation": "isRelatedTo",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7742641",
+      "relation": "isRelatedTo",
+      "resource_type": "publication-workingpaper"
+    },
+    {
+      "identifier": "https://github.com/kumarshaz/polyglot-modernization-replication",
+      "relation": "isSupplementedBy",
+      "resource_type": "software"
+    }
+  ]
+}

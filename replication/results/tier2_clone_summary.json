@@ -1,0 +1,361 @@
+{
+  "stage": "m00_clone_polyglot_tier2",
+  "timestamp_utc": "2026-12-02T02:30:23.165878+00:00",
+  "elapsed_sec": 42.95,
+  "manifest_version": "1.0-track2",
+  "manifest_path": "replication/pipeline/config/polyglot_manifest.toml",
+  "tier2_clones_dir": "scratch/git_clones_tier2",
+  "skip_clone": false,
+  "fetch_existing": false,
+  "max_repos": null,
+  "total_roster_before_cap": 181,
+  "total_roster_processed": 181,
+  "selection_stats": {
+    "total_unique_repos": 181,
+    "pinned_repos_count": 71,
+    "java_curated_added": 26,
+    "denylisted_inaccessible_repos": [
+      "odigos-io/odigos",
+      "veloera/veloera",
+      "wgzhao/dbeaver-agent"
+    ],
+    "tq_selected_count": 45,
+    "tq_overlap_with_paired": 15,
+    "tq_net_new": 30
+  },
+  "clone_status_breakdown": {
+    "cloned": 11,
+    "reused": 4,
+    "cached": 166,
+    "fetched": 0,
+    "failed": 0,
+    "skipped": 0,
+    "available_bare_clones": 181,
+    "raw_counts": {
+      "cached": 166,
+      "reused": 4,
+      "cloned": 11
+    }
+  },
+  "attrition_conservation": {
+    "roster_bare_clones": {
+      "stage": "m00_tier2_bare_clone_roster",
+      "n_raw": 181,
+      "n_excluded": 0,
+      "n_final": 181,
+      "note": "Ranked Tier-2 polyglot & AgenticPRs roster to accessible anonymous bare clones."
+    }
+  },
+  "per_language_counts": {
+    "C#": {
+      "total": 30,
+      "available_bare_clones": 30,
+      "cloned": 0,
+      "reused": 0,
+      "cached": 30,
+      "fetched": 0,
+      "failed": 0,
+      "skipped": 0,
+      "agent_prs_expected": 808,
+      "human_prs_expected": 465,
+      "tq_merged_expected": 1691,
+      "tq_adapted_expected": 849
+    },
+    "Dart": {
+      "total": 1,
+      "available_bare_clones": 1,
+      "cloned": 0,
+      "reused": 0,
+      "cached": 1,
+      "fetched": 0,
+      "failed": 0,
+      "skipped": 0,
+      "agent_prs_expected": 6,
+      "human_prs_expected": 0,
+      "tq_merged_expected": 46,
+      "tq_adapted_expected": 39
+    },
+    "Elixir": {
+      "total": 1,
+      "available_bare_clones": 1,
+      "cloned": 0,
+      "reused": 0,
+      "cached": 1,
+      "fetched": 0,
+      "failed": 0,
+      "skipped": 0,
+      "agent_prs_expected": 1,
+      "human_prs_expected": 1,
+      "tq_merged_expected": 247,
+      "tq_adapted_expected": 165
+    },
+    "Go": {
+      "total": 31,
+      "available_bare_clones": 31,
+      "cloned": 0,
+      "reused": 0,
+      "cached": 31,
+      "fetched": 0,
+      "failed": 0,
+      "skipped": 0,
+      "agent_prs_expected": 460,
+      "human_prs_expected": 263,
+      "tq_merged_expected": 1780,
+      "tq_adapted_expected": 1102
+    },
+    "Java": {
+      "total": 57,
+      "available_bare_clones": 57,
+      "cloned": 11,
+      "reused": 4,
+      "cached": 42,
+      "fetched": 0,
+      "failed": 0,
+      "skipped": 0,
+      "agent_prs_expected": 1654,
+      "human_prs_expected": 169,
+      "tq_merged_expected": 5927,
+      "tq_adapted_expected": 3025
+    },
+    "PHP": {
+      "total": 1,
+      "available_bare_clones": 1,
+      "cloned": 0,
+      "reused": 0,
+      "cached": 1,
+      "fetched": 0,
+      "failed": 0,
+      "skipped": 0,
+      "agent_prs_expected": 11,
+      "human_prs_expected": 7,
+      "tq_merged_expected": 1280,
+      "tq_adapted_expected": 745
+    },
+    "Python": {
+      "total": 8,
+      "available_bare_clones": 8,
+      "cloned": 0,
+      "reused": 0,
+      "cached": 8,
+      "fetched": 0,
+      "failed": 0,
+      "skipped": 0,
+      "agent_prs_expected": 341,
+      "human_prs_expected": 229,
+      "tq_merged_expected": 4039,
+      "tq_adapted_expected": 1886
+    },
+    "Ruby": {
+      "total": 1,
+      "available_bare_clones": 1,
+      "cloned": 0,
+      "reused": 0,
+      "cached": 1,
+      "fetched": 0,
+      "failed": 0,
+      "skipped": 0,
+      "agent_prs_expected": 1,
+      "human_prs_expected": 0,
+      "tq_merged_expected": 368,
+      "tq_adapted_expected": 168
+    },
+    "Rust": {
+      "total": 30,
+      "available_bare_clones": 30,
+      "cloned": 0,
+      "reused": 0,
+      "cached": 30,
+      "fetched": 0,
+      "failed": 0,
+      "skipped": 0,
+      "agent_prs_expected": 663,
+      "human_prs_expected": 410,
+      "tq_merged_expected": 1508,
+      "tq_adapted_expected": 760
+    },
+    "Swift": {
+      "total": 1,
+      "available_bare_clones": 1,
+      "cloned": 0,
+      "reused": 0,
+      "cached": 1,
+      "fetched": 0,
+      "failed": 0,
+      "skipped": 0,
+      "agent_prs_expected": 3,
+      "human_prs_expected": 0,
+      "tq_merged_expected": 172,
+      "tq_adapted_expected": 131
+    },
+    "TypeScript": {
+      "total": 19,
+      "available_bare_clones": 19,
+      "cloned": 0,
+      "reused": 0,
+      "cached": 19,
+      "fetched": 0,
+      "failed": 0,
+      "skipped": 0,
+      "agent_prs_expected": 834,
+      "human_prs_expected": 587,
+      "tq_merged_expected": 5727,
+      "tq_adapted_expected": 2618
+    },
+    "Zig": {
+      "total": 1,
+      "available_bare_clones": 1,
+      "cloned": 0,
+      "reused": 0,
+      "cached": 1,
+      "fetched": 0,
+      "failed": 0,
+      "skipped": 0,
+      "agent_prs_expected": 131,
+      "human_prs_expected": 116,
+      "tq_merged_expected": 895,
+      "tq_adapted_expected": 304
+    }
+  },
+  "per_cohort_counts": {
+    "paired_java": {
+      "total": 57,
+      "available_bare_clones": 57,
+      "failed": 0,
+      "skipped": 0,
+      "agent_prs_expected": 1654,
+      "human_prs_expected": 169,
+      "tq_merged_expected": 5927,
+      "tq_adapted_expected": 3025
+    },
+    "paired_csharp": {
+      "total": 30,
+      "available_bare_clones": 30,
+      "failed": 0,
+      "skipped": 0,
+      "agent_prs_expected": 808,
+      "human_prs_expected": 465,
+      "tq_merged_expected": 1691,
+      "tq_adapted_expected": 849
+    },
+    "paired_go": {
+      "total": 31,
+      "available_bare_clones": 31,
+      "failed": 0,
+      "skipped": 0,
+      "agent_prs_expected": 460,
+      "human_prs_expected": 263,
+      "tq_merged_expected": 1780,
+      "tq_adapted_expected": 1102
+    },
+    "paired_rust": {
+      "total": 30,
+      "available_bare_clones": 30,
+      "failed": 0,
+      "skipped": 0,
+      "agent_prs_expected": 663,
+      "human_prs_expected": 410,
+      "tq_merged_expected": 1508,
+      "tq_adapted_expected": 760
+    },
+    "agentic_tq": {
+      "total": 47,
+      "available_bare_clones": 47,
+      "failed": 0,
+      "skipped": 0,
+      "agent_prs_expected": 1748,
+      "human_prs_expected": 1106,
+      "tq_merged_expected": 20243,
+      "tq_adapted_expected": 9750
+    }
+  },
+  "dataset_cross_coverage": {
+    "in_aidev_agent": 181,
+    "in_aidev_human": 124,
+    "in_agentic_tq": 67,
+    "in_agenticflict": 152,
+    "in_codage": 0,
+    "in_coderabbit": 11,
+    "in_swe_polybench": 2
+  },
+  "failed_repositories": [],
+  "input_dataset_provenance": {
+    "aidev_pull_request": {
+      "path": "scratch/aidev/pull_request.parquet",
+      "relative_path": "aidev/pull_request.parquet",
+      "format": "parquet",
+      "size_bytes": 16855612,
+      "sha256": "08f520b5ef36b6281f82090db09ac14aefc3534ee113886e7bc85131fd8d214c",
+      "row_count": 33596
+    },
+    "aidev_human_pull_request": {
+      "path": "scratch/aidev/human_pull_request.parquet",
+      "relative_path": "aidev/human_pull_request.parquet",
+      "format": "parquet",
+      "size_bytes": 4387171,
+      "sha256": "910238f8fe5deb544ae82be343232ff6838f271f3de4b4e4787a515336a91248",
+      "row_count": 6618
+    },
+    "aidev_repository": {
+      "path": "scratch/aidev/repository.parquet",
+      "relative_path": "aidev/repository.parquet",
+      "format": "parquet",
+      "size_bytes": 167251,
+      "sha256": "5b76717c39be1cada097d680aa0fcecd03611aa52ae05ef7f1d1e0e1e8b34192",
+      "row_count": 2807
+    },
+    "aidev_all_repo": {
+      "path": "scratch/aidev/aidev_all_repo.parquet",
+      "relative_path": "aidev/aidev_all_repo.parquet",
+      "format": "parquet",
+      "size_bytes": 6136253,
+      "sha256": "682a612d420420b1c738930332c78eae46268fc3bee7de12ca2f49da657741b1",
+      "row_count": 116211
+    },
+    "agentic_prs_test_quality": {
+      "path": "scratch/agentic_prs/pr_test_quality.parquet",
+      "relative_path": "agentic_prs/pr_test_quality.parquet",
+      "format": "parquet",
+      "size_bytes": 594070,
+      "sha256": "a3f4ec8082d3c5a66c0e8528a5987a599c54b4dd3dce2c3be497f870c4ab07cc",
+      "row_count": 49042
+    },
+    "agenticflict_pr_clean": {
+      "path": "scratch/agenticflict/data/clean/agenticflict_pr_clean.csv",
+      "relative_path": "agenticflict/data/clean/agenticflict_pr_clean.csv",
+      "format": "csv",
+      "size_bytes": 37583449,
+      "sha256": "f2226d15fc68595ba049359c6bed2a19882dc606babb665d4f658c9438ae8d23",
+      "row_count": 142652
+    },
+    "codage_pr_sample": {
+      "path": "scratch/codage/codage_pr_sample.parquet",
+      "relative_path": "codage/codage_pr_sample.parquet",
+      "format": "parquet",
+      "size_bytes": 179297,
+      "sha256": "49ecf07f85512c38cfca6b294d2c0e22c92bbc61c93100274d0a3a126be84c04",
+      "row_count": 10000
+    },
+    "coderabbit_repositories": {
+      "path": "scratch/coderabbit/repositories.parquet",
+      "relative_path": "coderabbit/repositories.parquet",
+      "format": "parquet",
+      "size_bytes": 74035,
+      "sha256": "3dd31e01aa5fd9d3367ce8bc6f7459be01fff561a0d01f8609af9736dfb51c59",
+      "row_count": 481
+    },
+    "swe_polybench": {
+      "path": "scratch/swebench/swe_polybench.parquet",
+      "relative_path": "swebench/swe_polybench.parquet",
+      "format": "parquet",
+      "size_bytes": 26127906,
+      "sha256": "d2d5f7969318ff34ee2427bfeddddd7ffc14539ef3bd7af5346a4f9500cc688d",
+      "row_count": 2110
+    }
+  },
+  "outputs": {
+    "roster_csv": "replication/results/data_tables/tier2_polyglot_repo_roster.csv",
+    "roster_csv_sha256": "5596de3a071d687a608b2ff40b2011a5394ed96288fd3b0111fc224ada59b4fb",
+    "summary_json": "replication/results/tier2_clone_summary.json",
+    "verbose_log": "replication/logs/verbose_m00_clone_polyglot_tier2_20261202_022940.log"
+  }
+}

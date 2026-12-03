@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+title: "Replication Package and Empirical Dataset: Mirages of Language and Compiler Shields: Polyglot Failure Physics, Monorepo Scale, and AI Coding-Agent Reliability"
+message: "If you use these 181-repo polyglot SZZ, compiler-shield, bugfix-mechanism, or line-level git blame ledgers, please cite this dataset and accompanying working paper."
+type: dataset
+version: "1.0.0"
+date-released: "2026-12-02"
+license: Apache-2.0
+repository-code: "https://github.com/kumarshaz/polyglot-modernization-replication"
+authors:
+  - family-names: "Kumar"
+    given-names: "Shashi Nath"
+    orcid: "https://orcid.org/0009-0001-2864-4241"
+preferred-citation:
+  type: article
+  title: "Mirages of Language and Compiler Shields: Polyglot Failure Physics, Monorepo Scale, and AI Coding-Agent Reliability"
+  authors:
+    - family-names: "Kumar"
+      given-names: "Shashi Nath"
+      orcid: "https://orcid.org/0009-0001-2864-4241"
+  year: 2026
+  institution:
+    name: "Independent Researcher"
+  notes: "Zenodo DOI: Pending Zenodo Deposit (to be stamped at Gate 7B). Companion studies: Zenodo 10.5281/zenodo.24641064 / SSRN 7766039 and Zenodo 10.5281/zenodo.24452362 / SSRN 7742641."
+keywords:
+  - "polyglot software modernization"
+  - "AI coding agents"
+  - "compiler shields"
+  - "selection bias"
+  - "architectural fitness functions"
+  - "SZZ defect attribution"
+  - "monorepo scale"
+  - "dependency injection drift"
+  - "Rust concurrency"
+  - "git blame calibration"
+  - "empirical software engineering"
+  - "replication package"

@@ -1,0 +1,1469 @@
+{
+  "generated_at_utc": "2026-12-02T02:33:17.968073+00:00",
+  "timestamped_log_path": "replication/logs/verbose_m01_extract_compiler_and_arch_shields_20261202_023032.log",
+  "roster_csv_path": "replication/results/data_tables/tier2_polyglot_repo_roster.csv",
+  "roster_csv_sha256": "5596de3a071d687a608b2ff40b2011a5394ed96288fd3b0111fc224ada59b4fb",
+  "roster_rows_total": 181,
+  "unique_roster_repos": 181,
+  "cloned_repos_scanned": 181,
+  "missing_clones_skipped": 0,
+  "attrition_conservation": {
+    "roster_compiler_shield_scan": {
+      "stage": "m01_compiler_shield_roster_scan",
+      "n_raw": 181,
+      "n_excluded": 0,
+      "n_final": 181,
+      "note": "Unique Tier-2 roster repositories to locally parsed HEAD compiler/fitness guardrails."
+    },
+    "shield_timeline_coverage": {
+      "stage": "m01_shield_timeline_coverage",
+      "n_raw": 181,
+      "n_excluded": 0,
+      "n_final": 181,
+      "note": "Scanned Tier-2 repositories with reconstructed point-in-time historical shield baseline/timeline."
+    }
+  },
+  "ledger_csv_path": "replication/results/data_tables/polyglot_compiler_shields_ledger.csv",
+  "ledger_csv_sha256": "9c8395f154d5f11892701d10b3bc7e7b32e2422ef501b26b53dd6e837c0af97c",
+  "timeline_csv_path": "replication/results/data_tables/polyglot_shield_adoption_timeline.csv",
+  "timeline_csv_sha256": "36a03e065c5b0b0888a3990252bfd45469866d94b0e65d2d11a5363a6f1f42f3",
+  "timeline_rows_total": 248,
+  "timeline_repos_with_transitions": 49,
+  "timeline_transition_events_count": 67,
+  "tier_distribution_overall": {
+    "Tier0_Unshielded": 2,
+    "Tier1_Basic_CI_Lint": 63,
+    "Tier2_Strict_Compiler_Or_Analyzer": 83,
+    "Tier3_Full_Shield_Plus_ArchFitness": 33
+  },
+  "by_primary_build_language": {
+    "C#": {
+      "repos_count": 30,
+      "tier_counts": {
+        "Tier0_Unshielded": 0,
+        "Tier1_Basic_CI_Lint": 7,
+        "Tier2_Strict_Compiler_Or_Analyzer": 9,
+        "Tier3_Full_Shield_Plus_ArchFitness": 14
+      },
+      "metrics": {
+        "has_arch_fitness_function": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_strict_compiler_warnings": {
+          "count": 17,
+          "pct": 56.67
+        },
+        "has_nullable_enable": {
+          "count": 21,
+          "pct": 70.0
+        },
+        "has_static_analyzer": {
+          "count": 20,
+          "pct": 66.67
+        },
+        "has_framework_di_orm": {
+          "count": 20,
+          "pct": 66.67
+        },
+        "has_clippy_deny": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_rust_unsafe_forbid": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_golangci_lint": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_go_vet": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_race_detector": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_codeowners": {
+          "count": 19,
+          "pct": 63.33
+        },
+        "has_agent_boundary_contract": {
+          "count": 21,
+          "pct": 70.0
+        }
+      },
+      "structural_complexity": {
+        "mean_codeowners_owner_count": 14.13,
+        "mean_repo_source_files_count": 12849.17,
+        "mean_repo_module_dirs_count": 58.43
+      }
+    },
+    "Go": {
+      "repos_count": 33,
+      "tier_counts": {
+        "Tier0_Unshielded": 0,
+        "Tier1_Basic_CI_Lint": 5,
+        "Tier2_Strict_Compiler_Or_Analyzer": 27,
+        "Tier3_Full_Shield_Plus_ArchFitness": 1
+      },
+      "metrics": {
+        "has_arch_fitness_function": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_strict_compiler_warnings": {
+          "count": 2,
+          "pct": 6.06
+        },
+        "has_nullable_enable": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_static_analyzer": {
+          "count": 28,
+          "pct": 84.85
+        },
+        "has_framework_di_orm": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_clippy_deny": {
+          "count": 1,
+          "pct": 3.03
+        },
+        "has_rust_unsafe_forbid": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_golangci_lint": {
+          "count": 26,
+          "pct": 78.79
+        },
+        "has_go_vet": {
+          "count": 1,
+          "pct": 3.03
+        },
+        "has_race_detector": {
+          "count": 8,
+          "pct": 24.24
+        },
+        "has_codeowners": {
+          "count": 19,
+          "pct": 57.58
+        },
+        "has_agent_boundary_contract": {
+          "count": 25,
+          "pct": 75.76
+        }
+      },
+      "structural_complexity": {
+        "mean_codeowners_owner_count": 9.33,
+        "mean_repo_source_files_count": 2603.64,
+        "mean_repo_module_dirs_count": 78.58
+      }
+    },
+    "Java": {
+      "repos_count": 61,
+      "tier_counts": {
+        "Tier0_Unshielded": 2,
+        "Tier1_Basic_CI_Lint": 25,
+        "Tier2_Strict_Compiler_Or_Analyzer": 22,
+        "Tier3_Full_Shield_Plus_ArchFitness": 12
+      },
+      "metrics": {
+        "has_arch_fitness_function": {
+          "count": 10,
+          "pct": 16.39
+        },
+        "has_strict_compiler_warnings": {
+          "count": 16,
+          "pct": 26.23
+        },
+        "has_nullable_enable": {
+          "count": 4,
+          "pct": 6.56
+        },
+        "has_static_analyzer": {
+          "count": 25,
+          "pct": 40.98
+        },
+        "has_framework_di_orm": {
+          "count": 21,
+          "pct": 34.43
+        },
+        "has_clippy_deny": {
+          "count": 2,
+          "pct": 3.28
+        },
+        "has_rust_unsafe_forbid": {
+          "count": 1,
+          "pct": 1.64
+        },
+        "has_golangci_lint": {
+          "count": 3,
+          "pct": 4.92
+        },
+        "has_go_vet": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_race_detector": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_codeowners": {
+          "count": 25,
+          "pct": 40.98
+        },
+        "has_agent_boundary_contract": {
+          "count": 45,
+          "pct": 73.77
+        }
+      },
+      "structural_complexity": {
+        "mean_codeowners_owner_count": 4.41,
+        "mean_repo_source_files_count": 5250.49,
+        "mean_repo_module_dirs_count": 31.59
+      }
+    },
+    "Multi_Lang": {
+      "repos_count": 5,
+      "tier_counts": {
+        "Tier0_Unshielded": 0,
+        "Tier1_Basic_CI_Lint": 2,
+        "Tier2_Strict_Compiler_Or_Analyzer": 2,
+        "Tier3_Full_Shield_Plus_ArchFitness": 1
+      },
+      "metrics": {
+        "has_arch_fitness_function": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_strict_compiler_warnings": {
+          "count": 2,
+          "pct": 40.0
+        },
+        "has_nullable_enable": {
+          "count": 1,
+          "pct": 20.0
+        },
+        "has_static_analyzer": {
+          "count": 3,
+          "pct": 60.0
+        },
+        "has_framework_di_orm": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_clippy_deny": {
+          "count": 2,
+          "pct": 40.0
+        },
+        "has_rust_unsafe_forbid": {
+          "count": 1,
+          "pct": 20.0
+        },
+        "has_golangci_lint": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_go_vet": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_race_detector": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_codeowners": {
+          "count": 4,
+          "pct": 80.0
+        },
+        "has_agent_boundary_contract": {
+          "count": 5,
+          "pct": 100.0
+        }
+      },
+      "structural_complexity": {
+        "mean_codeowners_owner_count": 3.2,
+        "mean_repo_source_files_count": 12333.6,
+        "mean_repo_module_dirs_count": 89.2
+      }
+    },
+    "Python": {
+      "repos_count": 1,
+      "tier_counts": {
+        "Tier0_Unshielded": 0,
+        "Tier1_Basic_CI_Lint": 1,
+        "Tier2_Strict_Compiler_Or_Analyzer": 0,
+        "Tier3_Full_Shield_Plus_ArchFitness": 0
+      },
+      "metrics": {
+        "has_arch_fitness_function": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_strict_compiler_warnings": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_nullable_enable": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_static_analyzer": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_framework_di_orm": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_clippy_deny": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_rust_unsafe_forbid": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_golangci_lint": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_go_vet": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_race_detector": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_codeowners": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_agent_boundary_contract": {
+          "count": 1,
+          "pct": 100.0
+        }
+      },
+      "structural_complexity": {
+        "mean_codeowners_owner_count": 0.0,
+        "mean_repo_source_files_count": 482.0,
+        "mean_repo_module_dirs_count": 14.0
+      }
+    },
+    "Ruby": {
+      "repos_count": 1,
+      "tier_counts": {
+        "Tier0_Unshielded": 0,
+        "Tier1_Basic_CI_Lint": 1,
+        "Tier2_Strict_Compiler_Or_Analyzer": 0,
+        "Tier3_Full_Shield_Plus_ArchFitness": 0
+      },
+      "metrics": {
+        "has_arch_fitness_function": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_strict_compiler_warnings": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_nullable_enable": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_static_analyzer": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_framework_di_orm": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_clippy_deny": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_rust_unsafe_forbid": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_golangci_lint": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_go_vet": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_race_detector": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_codeowners": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_agent_boundary_contract": {
+          "count": 1,
+          "pct": 100.0
+        }
+      },
+      "structural_complexity": {
+        "mean_codeowners_owner_count": 0.0,
+        "mean_repo_source_files_count": 7901.0,
+        "mean_repo_module_dirs_count": 65.0
+      }
+    },
+    "Rust": {
+      "repos_count": 31,
+      "tier_counts": {
+        "Tier0_Unshielded": 0,
+        "Tier1_Basic_CI_Lint": 3,
+        "Tier2_Strict_Compiler_Or_Analyzer": 23,
+        "Tier3_Full_Shield_Plus_ArchFitness": 5
+      },
+      "metrics": {
+        "has_arch_fitness_function": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_strict_compiler_warnings": {
+          "count": 27,
+          "pct": 87.1
+        },
+        "has_nullable_enable": {
+          "count": 2,
+          "pct": 6.45
+        },
+        "has_static_analyzer": {
+          "count": 27,
+          "pct": 87.1
+        },
+        "has_framework_di_orm": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_clippy_deny": {
+          "count": 26,
+          "pct": 83.87
+        },
+        "has_rust_unsafe_forbid": {
+          "count": 5,
+          "pct": 16.13
+        },
+        "has_golangci_lint": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_go_vet": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_race_detector": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_codeowners": {
+          "count": 14,
+          "pct": 45.16
+        },
+        "has_agent_boundary_contract": {
+          "count": 22,
+          "pct": 70.97
+        }
+      },
+      "structural_complexity": {
+        "mean_codeowners_owner_count": 2.48,
+        "mean_repo_source_files_count": 1924.61,
+        "mean_repo_module_dirs_count": 65.61
+      }
+    },
+    "Swift": {
+      "repos_count": 1,
+      "tier_counts": {
+        "Tier0_Unshielded": 0,
+        "Tier1_Basic_CI_Lint": 1,
+        "Tier2_Strict_Compiler_Or_Analyzer": 0,
+        "Tier3_Full_Shield_Plus_ArchFitness": 0
+      },
+      "metrics": {
+        "has_arch_fitness_function": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_strict_compiler_warnings": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_nullable_enable": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_static_analyzer": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_framework_di_orm": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_clippy_deny": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_rust_unsafe_forbid": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_golangci_lint": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_go_vet": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_race_detector": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_codeowners": {
+          "count": 1,
+          "pct": 100.0
+        },
+        "has_agent_boundary_contract": {
+          "count": 1,
+          "pct": 100.0
+        }
+      },
+      "structural_complexity": {
+        "mean_codeowners_owner_count": 6.0,
+        "mean_repo_source_files_count": 1968.0,
+        "mean_repo_module_dirs_count": 75.0
+      }
+    },
+    "TypeScript": {
+      "repos_count": 18,
+      "tier_counts": {
+        "Tier0_Unshielded": 0,
+        "Tier1_Basic_CI_Lint": 18,
+        "Tier2_Strict_Compiler_Or_Analyzer": 0,
+        "Tier3_Full_Shield_Plus_ArchFitness": 0
+      },
+      "metrics": {
+        "has_arch_fitness_function": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_strict_compiler_warnings": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_nullable_enable": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_static_analyzer": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_framework_di_orm": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_clippy_deny": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_rust_unsafe_forbid": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_golangci_lint": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_go_vet": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_race_detector": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_codeowners": {
+          "count": 11,
+          "pct": 61.11
+        },
+        "has_agent_boundary_contract": {
+          "count": 16,
+          "pct": 88.89
+        }
+      },
+      "structural_complexity": {
+        "mean_codeowners_owner_count": 4.89,
+        "mean_repo_source_files_count": 7810.28,
+        "mean_repo_module_dirs_count": 32.83
+      }
+    }
+  },
+  "by_manifest_language": {
+    "C#": {
+      "repos_count": 30,
+      "tier_counts": {
+        "Tier0_Unshielded": 0,
+        "Tier1_Basic_CI_Lint": 7,
+        "Tier2_Strict_Compiler_Or_Analyzer": 9,
+        "Tier3_Full_Shield_Plus_ArchFitness": 14
+      },
+      "metrics": {
+        "has_arch_fitness_function": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_strict_compiler_warnings": {
+          "count": 17,
+          "pct": 56.67
+        },
+        "has_nullable_enable": {
+          "count": 21,
+          "pct": 70.0
+        },
+        "has_static_analyzer": {
+          "count": 20,
+          "pct": 66.67
+        },
+        "has_framework_di_orm": {
+          "count": 20,
+          "pct": 66.67
+        },
+        "has_clippy_deny": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_rust_unsafe_forbid": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_golangci_lint": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_go_vet": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_race_detector": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_codeowners": {
+          "count": 19,
+          "pct": 63.33
+        },
+        "has_agent_boundary_contract": {
+          "count": 21,
+          "pct": 70.0
+        }
+      },
+      "structural_complexity": {
+        "mean_codeowners_owner_count": 14.13,
+        "mean_repo_source_files_count": 12849.17,
+        "mean_repo_module_dirs_count": 58.43
+      }
+    },
+    "Dart": {
+      "repos_count": 1,
+      "tier_counts": {
+        "Tier0_Unshielded": 0,
+        "Tier1_Basic_CI_Lint": 1,
+        "Tier2_Strict_Compiler_Or_Analyzer": 0,
+        "Tier3_Full_Shield_Plus_ArchFitness": 0
+      },
+      "metrics": {
+        "has_arch_fitness_function": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_strict_compiler_warnings": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_nullable_enable": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_static_analyzer": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_framework_di_orm": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_clippy_deny": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_rust_unsafe_forbid": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_golangci_lint": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_go_vet": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_race_detector": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_codeowners": {
+          "count": 1,
+          "pct": 100.0
+        },
+        "has_agent_boundary_contract": {
+          "count": 1,
+          "pct": 100.0
+        }
+      },
+      "structural_complexity": {
+        "mean_codeowners_owner_count": 2.0,
+        "mean_repo_source_files_count": 61.0,
+        "mean_repo_module_dirs_count": 3.0
+      }
+    },
+    "Elixir": {
+      "repos_count": 1,
+      "tier_counts": {
+        "Tier0_Unshielded": 0,
+        "Tier1_Basic_CI_Lint": 0,
+        "Tier2_Strict_Compiler_Or_Analyzer": 1,
+        "Tier3_Full_Shield_Plus_ArchFitness": 0
+      },
+      "metrics": {
+        "has_arch_fitness_function": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_strict_compiler_warnings": {
+          "count": 1,
+          "pct": 100.0
+        },
+        "has_nullable_enable": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_static_analyzer": {
+          "count": 1,
+          "pct": 100.0
+        },
+        "has_framework_di_orm": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_clippy_deny": {
+          "count": 1,
+          "pct": 100.0
+        },
+        "has_rust_unsafe_forbid": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_golangci_lint": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_go_vet": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_race_detector": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_codeowners": {
+          "count": 1,
+          "pct": 100.0
+        },
+        "has_agent_boundary_contract": {
+          "count": 1,
+          "pct": 100.0
+        }
+      },
+      "structural_complexity": {
+        "mean_codeowners_owner_count": 0.0,
+        "mean_repo_source_files_count": 795.0,
+        "mean_repo_module_dirs_count": 14.0
+      }
+    },
+    "Go": {
+      "repos_count": 31,
+      "tier_counts": {
+        "Tier0_Unshielded": 0,
+        "Tier1_Basic_CI_Lint": 3,
+        "Tier2_Strict_Compiler_Or_Analyzer": 27,
+        "Tier3_Full_Shield_Plus_ArchFitness": 1
+      },
+      "metrics": {
+        "has_arch_fitness_function": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_strict_compiler_warnings": {
+          "count": 2,
+          "pct": 6.45
+        },
+        "has_nullable_enable": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_static_analyzer": {
+          "count": 28,
+          "pct": 90.32
+        },
+        "has_framework_di_orm": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_clippy_deny": {
+          "count": 1,
+          "pct": 3.23
+        },
+        "has_rust_unsafe_forbid": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_golangci_lint": {
+          "count": 26,
+          "pct": 83.87
+        },
+        "has_go_vet": {
+          "count": 1,
+          "pct": 3.23
+        },
+        "has_race_detector": {
+          "count": 8,
+          "pct": 25.81
+        },
+        "has_codeowners": {
+          "count": 18,
+          "pct": 58.06
+        },
+        "has_agent_boundary_contract": {
+          "count": 23,
+          "pct": 74.19
+        }
+      },
+      "structural_complexity": {
+        "mean_codeowners_owner_count": 9.71,
+        "mean_repo_source_files_count": 2634.35,
+        "mean_repo_module_dirs_count": 76.74
+      }
+    },
+    "Java": {
+      "repos_count": 57,
+      "tier_counts": {
+        "Tier0_Unshielded": 2,
+        "Tier1_Basic_CI_Lint": 22,
+        "Tier2_Strict_Compiler_Or_Analyzer": 21,
+        "Tier3_Full_Shield_Plus_ArchFitness": 12
+      },
+      "metrics": {
+        "has_arch_fitness_function": {
+          "count": 10,
+          "pct": 17.54
+        },
+        "has_strict_compiler_warnings": {
+          "count": 15,
+          "pct": 26.32
+        },
+        "has_nullable_enable": {
+          "count": 4,
+          "pct": 7.02
+        },
+        "has_static_analyzer": {
+          "count": 24,
+          "pct": 42.11
+        },
+        "has_framework_di_orm": {
+          "count": 20,
+          "pct": 35.09
+        },
+        "has_clippy_deny": {
+          "count": 2,
+          "pct": 3.51
+        },
+        "has_rust_unsafe_forbid": {
+          "count": 1,
+          "pct": 1.75
+        },
+        "has_golangci_lint": {
+          "count": 3,
+          "pct": 5.26
+        },
+        "has_go_vet": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_race_detector": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_codeowners": {
+          "count": 21,
+          "pct": 36.84
+        },
+        "has_agent_boundary_contract": {
+          "count": 41,
+          "pct": 71.93
+        }
+      },
+      "structural_complexity": {
+        "mean_codeowners_owner_count": 4.12,
+        "mean_repo_source_files_count": 5036.33,
+        "mean_repo_module_dirs_count": 32.09
+      }
+    },
+    "PHP": {
+      "repos_count": 1,
+      "tier_counts": {
+        "Tier0_Unshielded": 0,
+        "Tier1_Basic_CI_Lint": 1,
+        "Tier2_Strict_Compiler_Or_Analyzer": 0,
+        "Tier3_Full_Shield_Plus_ArchFitness": 0
+      },
+      "metrics": {
+        "has_arch_fitness_function": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_strict_compiler_warnings": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_nullable_enable": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_static_analyzer": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_framework_di_orm": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_clippy_deny": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_rust_unsafe_forbid": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_golangci_lint": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_go_vet": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_race_detector": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_codeowners": {
+          "count": 1,
+          "pct": 100.0
+        },
+        "has_agent_boundary_contract": {
+          "count": 1,
+          "pct": 100.0
+        }
+      },
+      "structural_complexity": {
+        "mean_codeowners_owner_count": 0.0,
+        "mean_repo_source_files_count": 17237.0,
+        "mean_repo_module_dirs_count": 21.0
+      }
+    },
+    "Python": {
+      "repos_count": 8,
+      "tier_counts": {
+        "Tier0_Unshielded": 0,
+        "Tier1_Basic_CI_Lint": 7,
+        "Tier2_Strict_Compiler_Or_Analyzer": 1,
+        "Tier3_Full_Shield_Plus_ArchFitness": 0
+      },
+      "metrics": {
+        "has_arch_fitness_function": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_strict_compiler_warnings": {
+          "count": 1,
+          "pct": 12.5
+        },
+        "has_nullable_enable": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_static_analyzer": {
+          "count": 1,
+          "pct": 12.5
+        },
+        "has_framework_di_orm": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_clippy_deny": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_rust_unsafe_forbid": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_golangci_lint": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_go_vet": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_race_detector": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_codeowners": {
+          "count": 4,
+          "pct": 50.0
+        },
+        "has_agent_boundary_contract": {
+          "count": 7,
+          "pct": 87.5
+        }
+      },
+      "structural_complexity": {
+        "mean_codeowners_owner_count": 9.5,
+        "mean_repo_source_files_count": 6603.38,
+        "mean_repo_module_dirs_count": 37.38
+      }
+    },
+    "Ruby": {
+      "repos_count": 1,
+      "tier_counts": {
+        "Tier0_Unshielded": 0,
+        "Tier1_Basic_CI_Lint": 1,
+        "Tier2_Strict_Compiler_Or_Analyzer": 0,
+        "Tier3_Full_Shield_Plus_ArchFitness": 0
+      },
+      "metrics": {
+        "has_arch_fitness_function": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_strict_compiler_warnings": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_nullable_enable": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_static_analyzer": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_framework_di_orm": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_clippy_deny": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_rust_unsafe_forbid": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_golangci_lint": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_go_vet": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_race_detector": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_codeowners": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_agent_boundary_contract": {
+          "count": 1,
+          "pct": 100.0
+        }
+      },
+      "structural_complexity": {
+        "mean_codeowners_owner_count": 0.0,
+        "mean_repo_source_files_count": 7901.0,
+        "mean_repo_module_dirs_count": 65.0
+      }
+    },
+    "Rust": {
+      "repos_count": 30,
+      "tier_counts": {
+        "Tier0_Unshielded": 0,
+        "Tier1_Basic_CI_Lint": 3,
+        "Tier2_Strict_Compiler_Or_Analyzer": 23,
+        "Tier3_Full_Shield_Plus_ArchFitness": 4
+      },
+      "metrics": {
+        "has_arch_fitness_function": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_strict_compiler_warnings": {
+          "count": 26,
+          "pct": 86.67
+        },
+        "has_nullable_enable": {
+          "count": 2,
+          "pct": 6.67
+        },
+        "has_static_analyzer": {
+          "count": 26,
+          "pct": 86.67
+        },
+        "has_framework_di_orm": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_clippy_deny": {
+          "count": 25,
+          "pct": 83.33
+        },
+        "has_rust_unsafe_forbid": {
+          "count": 4,
+          "pct": 13.33
+        },
+        "has_golangci_lint": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_go_vet": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_race_detector": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_codeowners": {
+          "count": 13,
+          "pct": 43.33
+        },
+        "has_agent_boundary_contract": {
+          "count": 21,
+          "pct": 70.0
+        }
+      },
+      "structural_complexity": {
+        "mean_codeowners_owner_count": 2.43,
+        "mean_repo_source_files_count": 1756.5,
+        "mean_repo_module_dirs_count": 67.0
+      }
+    },
+    "Swift": {
+      "repos_count": 1,
+      "tier_counts": {
+        "Tier0_Unshielded": 0,
+        "Tier1_Basic_CI_Lint": 1,
+        "Tier2_Strict_Compiler_Or_Analyzer": 0,
+        "Tier3_Full_Shield_Plus_ArchFitness": 0
+      },
+      "metrics": {
+        "has_arch_fitness_function": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_strict_compiler_warnings": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_nullable_enable": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_static_analyzer": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_framework_di_orm": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_clippy_deny": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_rust_unsafe_forbid": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_golangci_lint": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_go_vet": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_race_detector": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_codeowners": {
+          "count": 1,
+          "pct": 100.0
+        },
+        "has_agent_boundary_contract": {
+          "count": 1,
+          "pct": 100.0
+        }
+      },
+      "structural_complexity": {
+        "mean_codeowners_owner_count": 6.0,
+        "mean_repo_source_files_count": 1968.0,
+        "mean_repo_module_dirs_count": 75.0
+      }
+    },
+    "TypeScript": {
+      "repos_count": 19,
+      "tier_counts": {
+        "Tier0_Unshielded": 0,
+        "Tier1_Basic_CI_Lint": 17,
+        "Tier2_Strict_Compiler_Or_Analyzer": 1,
+        "Tier3_Full_Shield_Plus_ArchFitness": 1
+      },
+      "metrics": {
+        "has_arch_fitness_function": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_strict_compiler_warnings": {
+          "count": 1,
+          "pct": 5.26
+        },
+        "has_nullable_enable": {
+          "count": 1,
+          "pct": 5.26
+        },
+        "has_static_analyzer": {
+          "count": 2,
+          "pct": 10.53
+        },
+        "has_framework_di_orm": {
+          "count": 1,
+          "pct": 5.26
+        },
+        "has_clippy_deny": {
+          "count": 1,
+          "pct": 5.26
+        },
+        "has_rust_unsafe_forbid": {
+          "count": 1,
+          "pct": 5.26
+        },
+        "has_golangci_lint": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_go_vet": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_race_detector": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_codeowners": {
+          "count": 13,
+          "pct": 68.42
+        },
+        "has_agent_boundary_contract": {
+          "count": 18,
+          "pct": 94.74
+        }
+      },
+      "structural_complexity": {
+        "mean_codeowners_owner_count": 3.63,
+        "mean_repo_source_files_count": 6912.05,
+        "mean_repo_module_dirs_count": 44.63
+      }
+    },
+    "Zig": {
+      "repos_count": 1,
+      "tier_counts": {
+        "Tier0_Unshielded": 0,
+        "Tier1_Basic_CI_Lint": 0,
+        "Tier2_Strict_Compiler_Or_Analyzer": 0,
+        "Tier3_Full_Shield_Plus_ArchFitness": 1
+      },
+      "metrics": {
+        "has_arch_fitness_function": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_strict_compiler_warnings": {
+          "count": 1,
+          "pct": 100.0
+        },
+        "has_nullable_enable": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_static_analyzer": {
+          "count": 1,
+          "pct": 100.0
+        },
+        "has_framework_di_orm": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_clippy_deny": {
+          "count": 1,
+          "pct": 100.0
+        },
+        "has_rust_unsafe_forbid": {
+          "count": 1,
+          "pct": 100.0
+        },
+        "has_golangci_lint": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_go_vet": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_race_detector": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "has_codeowners": {
+          "count": 1,
+          "pct": 100.0
+        },
+        "has_agent_boundary_contract": {
+          "count": 1,
+          "pct": 100.0
+        }
+      },
+      "structural_complexity": {
+        "mean_codeowners_owner_count": 2.0,
+        "mean_repo_source_files_count": 44918.0,
+        "mean_repo_module_dirs_count": 202.0
+      }
+    }
+  },
+  "sample_tier3_repos": [
+    {
+      "repo_full_name": "dotnet/aspire",
+      "primary_build_language": "C#",
+      "guardrail_tier_label": "Tier3_Full_Shield_Plus_ArchFitness",
+      "arch_fitness_tools": "",
+      "static_analyzers_detected": "roslyn_analyzers",
+      "matched_config_paths": "Directory.Build.props;Directory.Packages.props;tests/Directory.Packages.props;src/Aspire.Cli/Aspire.Cli.csproj;tools/SelectTests/SelectTests.csproj;tools/CreateLayout/CreateLayout.csproj;src/Aspire.Managed/Aspire.Managed.csproj;tools/AspireMcpTools/AspireMcpTools.csproj;src/Aspire.Dashboard/Aspire.Dashboard.csproj;tools/QuarantineTools/QuarantineTools.csproj;.github/CODEOWNERS;AGENTS.md"
+    },
+    {
+      "repo_full_name": "dotnet/runtime",
+      "primary_build_language": "C#",
+      "guardrail_tier_label": "Tier3_Full_Shield_Plus_ArchFitness",
+      "arch_fitness_tools": "",
+      "static_analyzers_detected": "roslyn_analyzers",
+      "matched_config_paths": "Directory.Build.targets;eng/Analyzers.targets;.github/workflows/copilot-setup-steps.yml;src/tasks/Directory.Build.props;.github/CODEOWNERS;eng/common/AGENTS.md"
+    },
+    {
+      "repo_full_name": "microsoft/testfx",
+      "primary_build_language": "C#",
+      "guardrail_tier_label": "Tier3_Full_Shield_Plus_ArchFitness",
+      "arch_fitness_tools": "",
+      "static_analyzers_detected": "roslyn_analyzers",
+      "matched_config_paths": "Directory.Build.props;Directory.Packages.props;eng/Analyzers.props;src/Directory.Build.props;src/MSTest/TestFramework/TestFramework.csproj;src/MSTest/MSTest.Analyzers/MSTest.Analyzers.csproj;eng/bazel/mstest-consumer/MSTestPackageConsumer.csproj;src/MSTest/MSTest.SourceGeneration/MSTest.SourceGeneration.csproj;src/MTP/Microsoft.Testing.Platform/Microsoft.Testing.Platform.csproj;src/MSTest/MSTest.Extensions.Hosting/MSTest.Extensions.Hosting.csproj;test/UnitTests/TestFramework.UnitTests/TestFramework.UnitTests.csproj;src/MSTest/MSTest.Analyzers.CodeFixes/MSTest.Analyzers.CodeFixes.csproj;.github/workflows/unskip-closed-tests-tool/UnskipClosedTests.Tool.csproj;test/Performance/MSTest.Performance.Runner/MSTest.Performance.Runner.csproj;test/UnitTests/MSTest.Analyzers.UnitTests/MSTest.Analyzers.UnitTests.csproj"
+    },
+    {
+      "repo_full_name": "obi1kenobi/cargo-semver-checks",
+      "primary_build_language": "Rust",
+      "guardrail_tier_label": "Tier3_Full_Shield_Plus_ArchFitness",
+      "arch_fitness_tools": "",
+      "static_analyzers_detected": "clippy",
+      "matched_config_paths": "src/lib.rs;.github/workflows/ci.yml;CODEOWNERS;AGENTS.md;src/lints/AGENTS.md;test_crates/AGENTS.md"
+    },
+    {
+      "repo_full_name": "dotnet/maui",
+      "primary_build_language": "C#",
+      "guardrail_tier_label": "Tier3_Full_Shield_Plus_ArchFitness",
+      "arch_fitness_tools": "",
+      "static_analyzers_detected": "roslyn_analyzers",
+      "matched_config_paths": "Microsoft.Maui.sln;Directory.Build.props;Microsoft.Maui-dev.sln;Microsoft.Maui-vscode.sln;src/PublicAPI.targets;eng/BannedApis.targets;eng/NuGetVersions.targets;eng/automation/vs-workload.template.props;src/Templates/TemplateTestExtraTargets.targets;src/Core/src/Core.csproj;src/Essentials/src/Essentials.csproj;src/Templates/tests/Directory.Build.props;src/BlazorWebView/src/Directory.Build.props;src/Core/maps/src/Maps.csproj;AGENTS.md"
+    },
+    {
+      "repo_full_name": "Azure/azure-sdk-for-net",
+      "primary_build_language": "C#",
+      "guardrail_tier_label": "Tier3_Full_Shield_Plus_ArchFitness",
+      "arch_fitness_tools": "",
+      "static_analyzers_detected": "roslyn_analyzers",
+      "matched_config_paths": "eng/CodeAnalysis.ruleset;eng/Directory.Build.Common.props;eng/Directory.Build.Common.targets;.github/workflows/pr-re-review.lock.yml;sdk/agentserver/Directory.Build.props;sdk/provisioning/Directory.Build.props;eng/centralpackagemanagement/Directory.Packages.props;eng/centralpackagemanagement/Directory.Legacy.Packages.props;eng/centralpackagemanagement/Directory.Support.Packages.props;eng/centralpackagemanagement/Directory.Extensions.Packages.props;.github/CODEOWNERS;AGENTS.md;sdk/agentserver/AGENTS.md;sdk/agentserver/Azure.AI.AgentServer.Activity/AGENTS.md;sdk/agentserver/Azure.AI.AgentServer.Invocations/src/Voice/AGENTS.md"
+    },
+    {
+      "repo_full_name": "dotnet/msbuild",
+      "primary_build_language": "C#",
+      "guardrail_tier_label": "Tier3_Full_Shield_Plus_ArchFitness",
+      "arch_fitness_tools": "",
+      "static_analyzers_detected": "roslyn_analyzers",
+      "matched_config_paths": "Directory.Build.props;Directory.Packages.props;src/Directory.Build.props;src/Directory.Build.targets;src/Build/Microsoft.Build.csproj;src/StringTools/StringTools.csproj;src/TaskAnalyzer/TaskAnalyzer.csproj;eng/dependabot/Directory.Packages.props;src/Framework/Microsoft.Build.Framework.csproj;src/MSBuild.Benchmarks/MSBuild.Benchmarks.csproj;src/TaskAnalyzer.Tests/TaskAnalyzer.Tests.csproj;src/Tasks/Microsoft.Common.CurrentVersion.targets;src/aot-validation/Microsoft.Build.AotValidation.csproj;.github/CODEOWNERS;AGENTS.md"
+    },
+    {
+      "repo_full_name": "dotnet/sdk",
+      "primary_build_language": "C#",
+      "guardrail_tier_label": "Tier3_Full_Shield_Plus_ArchFitness",
+      "arch_fitness_tools": "",
+      "static_analyzers_detected": "roslyn_analyzers",
+      "matched_config_paths": "Directory.Build.props;Directory.Build.targets;Directory.Packages.props;test/ConditionalTests.props;src/TemplateEngine/Directory.Build.props;src/Compatibility/Directory.Packages.props;test/dotnet-watch.Tests/dotnet-watch.Tests.csproj;CODEOWNERS;.github/memory/ARCHITECTURE.md;.github/skills/AGENTS.md;AGENTS.md;eng/common/AGENTS.md;src/Cli/AGENTS.md;src/Containers/AGENTS.md;src/Dotnet.Watch/AGENTS.md"
+    },
+    {
+      "repo_full_name": "DaveSkender/Stock.Indicators",
+      "primary_build_language": "C#",
+      "guardrail_tier_label": "Tier3_Full_Shield_Plus_ArchFitness",
+      "arch_fitness_tools": "",
+      "static_analyzers_detected": "roslyn_analyzers",
+      "matched_config_paths": ".editorconfig;tests/.editorconfig;tools/.editorconfig;src/Indicators.csproj;tests/Directory.Build.props;src/Directory.Packages.props;tests/Directory.Packages.props;tools/Directory.Packages.props;.github/workflows/ci.yml;.github/workflows/test-examples.yml;.github/workflows/test-integration.yml;.github/workflows/deploy-package-nuget.yml;.github/workflows/deploy-package-github.yml;.github/workflows/test-indicators-matrix.yml;tests/Aot/Tests.Aot.csproj"
+    },
+    {
+      "repo_full_name": "Stirling-Tools/Stirling-PDF",
+      "primary_build_language": "Java",
+      "guardrail_tier_label": "Tier3_Full_Shield_Plus_ArchFitness",
+      "arch_fitness_tools": "archunit",
+      "static_analyzers_detected": "clippy;spotbugs",
+      "matched_config_paths": "build.gradle;app/saas/src/test/java/stirling/software/saas/architecture/ArchitectureTest.java;app/common/src/test/java/stirling/software/common/architecture/ArchitectureTest.java;app/core/build.gradle;app/saas/build.gradle;app/common/build.gradle;app/proprietary/build.gradle;frontend/src-tauri/Cargo.toml;frontend/src-tauri/provisioner/Cargo.toml;frontend/src-tauri/thumbnail-handler/Cargo.toml;.github/CODEOWNERS;AGENTS.md;CLAUDE.md"
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+# Declarative Tier-2 Polyglot Modernization & Test-Quality Clone Manifest (Scope A)
+# Parsed via Python 3.11+ stdlib `tomllib` (zero PyYAML dependency, zero GH API keys).
+
+version = "1.0-track2"
+clone_flags = ["--bare", "--filter=blob:none", "--quiet"]
+
+[targets]
+min_shared_repos_per_language = 15
+min_paired_human_prs_per_language = 250
+min_paired_agent_prs_per_language = 250
+min_agentic_prs_tq_szz = 400
+min_stars_curated = 100
+
+[quotas]
+max_repos_java = 65
+max_repos_csharp = 30
+max_repos_go = 31
+max_repos_rust = 30
+max_repos_agentic_tq = 45
+clone_workers = 6
+clone_timeout_s = 600
+
+[pinned_priority_repos]
+# Guaranteed inclusion of high-signal paired enterprise Java/.NET/Go/Rust & AgenticPRs repositories
+# discovered directly in on-disk AIDev, AgenticPRs, AgenticFlict, CodAGE, and SWE-PolyBench.
+java = [
+  "hmislk/hmis",
+  "StarRocks/starrocks",
+  "camunda/camunda",
+  "datahub-project/datahub",
+  "OpenHFT/Chronicle-Wire",
+  "OpenHFT/Chronicle-Core",
+  "valkey-io/valkey-glide",
+  "Azure/azure-sdk-for-java",
+  "OpenHFT/Java-Thread-Affinity",
+  "binarywang/WxJava",
+  "jbangdev/jbang",
+  "Stirling-Tools/Stirling-PDF",
+  "SimonHalvdansson/Harmonic-HN",
+  "OpenHFT/Java-Runtime-Compiler",
+  "apache/pinot",
+  "objectionary/eo",
+  "traccar/traccar",
+  "DataDog/dd-trace-java",
+  "sakaiproject/sakai",
+  "apache/pulsar",
+  "plantuml/plantuml",
+  "apolloconfig/apollo",
+]
+csharp = [
+  "dotnet/aspire",
+  "dotnet/runtime",
+  "dotnet/maui",
+  "Azure/azure-sdk-for-net",
+  "microsoft/testfx",
+  "daveskender/stock.indicators",
+  "dotnet/aspnetcore",
+  "microsoft/perfview",
+  "elsa-workflows/elsa-core",
+  "dotnet/razor",
+  "dotnet/msbuild",
+  "dotnet/sdk",
+  "nkdAgility/azure-devops-migration-tools",
+  "microsoft/Generative-AI-for-beginners-dotnet",
+]
+go = [
+  "kubernetes-sigs/cloud-provider-azure",
+  "cockroachdb/cockroach",
+  "evstack/ev-node",
+  "gofiber/fiber",
+  "go-vikunja/vikunja",
+  "bruin-data/bruin",
+  "dymensionxyz/dymension",
+  "elastic/terraform-provider-elasticstack",
+  "sysadminsmedia/homebox",
+  "vdaas/vald",
+  "celestiaorg/celestia-core",
+  "oapi-codegen/oapi-codegen",
+  "open-telemetry/opentelemetry-collector-contrib",
+  "microsoft/typescript-go",
+  "rqlite/rqlite",
+  "Azure/azure-sdk-for-go",
+  "tphakala/birdnet-go",
+]
+rust = [
+  "jdx/mise",
+  "bionic-gpt/bionic-gpt",
+  "GlareDB/glaredb",
+  "freenet/freenet-core",
+  "BoundaryML/baml",
+  "near/nearcore",
+  "PRQL/prql",
+  "vercel/turborepo",
+  "zed-industries/zed",
+  "obi1kenobi/cargo-semver-checks",
+  "getsentry/relay",
+  "EricLBuehler/mistral.rs",
+  "oxc-project/oxc",
+  "514-labs/moose",
+  "gluesql/gluesql",
+]
+agentic_tq = [
+  "firezone/firezone",
+  "airbytehq/airbyte",
+  "appsmithorg/appsmith",
+]

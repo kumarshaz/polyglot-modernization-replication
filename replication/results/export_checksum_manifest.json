@@ -1,0 +1,136 @@
+{
+  "schema_version": "1.0",
+  "artifact_count": 26,
+  "artifacts": [
+    {
+      "relative_path": "POLYGLOT_MODERNIZATION_REPORT.md",
+      "bytes": 50147,
+      "sha256": "cd34f669b081321659b71f658bed746f280a14227a84f2008cb5f919bf8a3ce6"
+    },
+    {
+      "relative_path": "attrition_summary.json",
+      "bytes": 3659,
+      "sha256": "6337f1da4f51bcfb95ed9c26fc107f1059621965ff184fa4de7bd4327f723704"
+    },
+    {
+      "relative_path": "data_tables/polyglot_bugfix_mechanisms_ledger.csv",
+      "bytes": 2377650,
+      "sha256": "73eb4279306ee1fc2c7f495b4eaecda83b32541614220d04f35068cec43c1512"
+    },
+    {
+      "relative_path": "data_tables/polyglot_compiler_shields_ledger.csv",
+      "bytes": 62084,
+      "sha256": "9c8395f154d5f11892701d10b3bc7e7b32e2422ef501b26b53dd6e837c0af97c"
+    },
+    {
+      "relative_path": "data_tables/polyglot_cox_ph_regression_log.csv",
+      "bytes": 33146,
+      "sha256": "06d8188a5d11f5c4e966350f5cc71478074396c193f9ca368b31225fa43d05a5"
+    },
+    {
+      "relative_path": "data_tables/polyglot_fixed_effects_regression_log.csv",
+      "bytes": 23961,
+      "sha256": "c2d6784380b5efc975be37ce7cf7243035c346ba6190cc3671d1512ad5dc729a"
+    },
+    {
+      "relative_path": "data_tables/polyglot_forcepush_agenticflict_ledger.csv",
+      "bytes": 57426,
+      "sha256": "1da07751081d129af320df4430418d9e9e0dafc3154f84b09ad40186decc6c59"
+    },
+    {
+      "relative_path": "data_tables/polyglot_line_blame_calibration_ledger.csv",
+      "bytes": 72723,
+      "sha256": "3fb13465e778623fc9fb9dc300694b6390b6e4223a2200f6f89b302dccbaee9a"
+    },
+    {
+      "relative_path": "data_tables/polyglot_m03_validation_audit_sample.csv",
+      "bytes": 233970,
+      "sha256": "0ad9ab1fff604e97d9f84ea6eee204cd39db6bf0c9006a394f79d10a326a2c30"
+    },
+    {
+      "relative_path": "data_tables/polyglot_mh_and_power_summary.csv",
+      "bytes": 32252,
+      "sha256": "0c30c1f389f5b967e77c39c5ef619f0e9b853a33029dee3011aa22d16ac2d692"
+    },
+    {
+      "relative_path": "data_tables/polyglot_other_java_blame_sensitivity_ledger.csv",
+      "bytes": 9443,
+      "sha256": "59cb71ea8d94083e125b123c1fc0c387b65cf3d92f58272efd5fcaf23e9ee78b"
+    },
+    {
+      "relative_path": "data_tables/polyglot_sensitivity_leave_one_out.csv",
+      "bytes": 20779,
+      "sha256": "d720242bd986022b80e891d864760500cea1713f4eea4864e80610c137c7db66"
+    },
+    {
+      "relative_path": "data_tables/polyglot_shield_adoption_timeline.csv",
+      "bytes": 35260,
+      "sha256": "36a03e065c5b0b0888a3990252bfd45469866d94b0e65d2d11a5363a6f1f42f3"
+    },
+    {
+      "relative_path": "data_tables/polyglot_shield_component_cox_log.csv",
+      "bytes": 73241,
+      "sha256": "f3c9fc27a667392623935785bef95c87b5f8375784209f919cc2874e5c93b896"
+    },
+    {
+      "relative_path": "data_tables/polyglot_szz_pr_ledger.csv",
+      "bytes": 20723320,
+      "sha256": "88528df70a9e7b276d31e0808d14fe4056b99052c0f692c6c6ba7dbdc4f8b7db"
+    },
+    {
+      "relative_path": "data_tables/polyglot_test_quality_szz_ledger.csv",
+      "bytes": 2643142,
+      "sha256": "23047b4d7c7e6a83862e0db9c30b98e4bdd80ac0e3d1a89d905db1b985a1b348"
+    },
+    {
+      "relative_path": "data_tables/polyglot_verified_case_studies.csv",
+      "bytes": 2902,
+      "sha256": "ab98919e7e5180cc4de8024cfb041b712071db457edcbcf0382c6763ed702c31"
+    },
+    {
+      "relative_path": "data_tables/tier2_polyglot_repo_roster.csv",
+      "bytes": 33512,
+      "sha256": "0c3e1696733d4a9cfb2604c5288f916108b043c1548b72754702c6044d8521d8"
+    },
+    {
+      "relative_path": "polyglot_bugfix_mechanisms_summary.json",
+      "bytes": 682833,
+      "sha256": "71f17423e298b7f2a1c052146a68506335f229340e2c0712e8424e12a34565c7"
+    },
+    {
+      "relative_path": "polyglot_compiler_shields_summary.json",
+      "bytes": 40606,
+      "sha256": "fe2126a81e07ee84e37bf25d2c3cf32ec4cf4a26e56b4867ed5daa5f8c6f05a4"
+    },
+    {
+      "relative_path": "polyglot_line_blame_calibration_summary.json",
+      "bytes": 28936,
+      "sha256": "7dbd73c42defc966137be590eb69a02a061d69e0f48e2f4a398fea17d143b504"
+    },
+    {
+      "relative_path": "polyglot_sensitivity_and_tooling_summary.json",
+      "bytes": 356873,
+      "sha256": "52c7388235e80e4f751f330ab3b7eec342d8396bbada8a126c6afbd9a1affa65"
+    },
+    {
+      "relative_path": "polyglot_statistical_synthesis.json",
+      "bytes": 1592524,
+      "sha256": "04ea0e6d437e1b03214c867ef7da442e256c92d01b6f8368602522f931372640"
+    },
+    {
+      "relative_path": "polyglot_szz_summary.json",
+      "bytes": 46427,
+      "sha256": "c8f79ef573cdb7ed3f1dee7f654c7b1671e6d658118cc446302b9da0a5a53aff"
+    },
+    {
+      "relative_path": "polyglot_test_adaptedness_and_forcepush_summary.json",
+      "bytes": 460789,
+      "sha256": "51711abe69db236abb3f13a5c0301c9f8f278ea778c489727416a31a5d31fcfd"
+    },
+    {
+      "relative_path": "tier2_clone_summary.json",
+      "bytes": 9965,
+      "sha256": "8be0cb59c74d5c6e9fc568021d5ea5bf15f97473fa9accd70c94ff21cac8d846"
+    }
+  ]
+}

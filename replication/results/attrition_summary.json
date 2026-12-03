@@ -1,0 +1,97 @@
+{
+  "generated_utc": "2026-12-03T04:08:51Z",
+  "source_synthesis_sha256": "04ea0e6d437e1b03214c867ef7da442e256c92d01b6f8368602522f931372640",
+  "attrition_conservation": {
+    "m00_tier2_bare_clone_roster": {
+      "stage": "m00_tier2_bare_clone_roster",
+      "n_raw": 181,
+      "n_excluded": 0,
+      "n_final": 181,
+      "note": "Ranked Tier-2 polyglot & AgenticPRs roster to accessible anonymous bare clones."
+    },
+    "m01_compiler_shield_roster_scan": {
+      "stage": "m01_compiler_shield_roster_scan",
+      "n_raw": 181,
+      "n_excluded": 0,
+      "n_final": 181,
+      "note": "Unique roster repositories scanned locally for HEAD build/compiler/fitness shields."
+    },
+    "m03_szz_to_target_bugfix_cohort": {
+      "stage": "m03_szz_to_target_bugfix_cohort",
+      "n_raw": 23104,
+      "n_excluded": 18385,
+      "n_final": 4719,
+      "note": "Uncensored-30d SZZ PRs filtered to target-language 30-day bugfix diffs classified by m03."
+    },
+    "m03b_stratified_line_blame_audit": {
+      "stage": "m03b_stratified_line_blame_audit",
+      "n_raw": 4632,
+      "n_excluded": 4392,
+      "n_final": 240,
+      "note": "Eligible non-revert target-language SZZ+ PRs sampled equally into 8-cell bounded line-blame audit."
+    },
+    "m04_agentic_prs_test_quality_szz_match": {
+      "stage": "m04_agentic_prs_test_quality_szz_match",
+      "n_raw": 49042,
+      "n_excluded": 32806,
+      "n_final": 16236,
+      "note": "Raw AgenticPRs test-quality rows matched to uncensored-30d polyglot SZZ ledger."
+    },
+    "m05_raw_ledger_to_u30": {
+      "stage": "m05_raw_ledger_to_u30",
+      "n_raw": 23104,
+      "n_excluded": 1,
+      "n_final": 23103,
+      "note": "Raw polyglot SZZ ledger filtered strictly to uncensored_30d == 1."
+    },
+    "m05_u30_excl_non_source_prs": {
+      "stage": "m05_u30_excl_non_source_prs",
+      "n_raw": 23103,
+      "n_excluded": 1946,
+      "n_final": 21157,
+      "note": "Exclude non-source / test-only PRs (src_files_count == 0) where source SZZ cannot trigger."
+    },
+    "m05_u30_excl_human_bots": {
+      "stage": "m05_u30_excl_human_bots",
+      "n_raw": 21157,
+      "n_excluded": 186,
+      "n_final": 20971,
+      "note": "Exclude automated bot accounts ([bot], maestro, is_bot_baseline == 1) from Human_Engineer baseline."
+    },
+    "m05_u30_excl_docs_tutorial_repos": {
+      "stage": "m05_u30_excl_docs_tutorial_repos",
+      "n_raw": 20971,
+      "n_excluded": 57,
+      "n_final": 20914,
+      "note": "Exclude non-application docs/tutorial repositories (dotnet-api-docs, generative-ai-for-beginners-dotnet)."
+    },
+    "m05_u30_to_target_language_prs": {
+      "stage": "m05_u30_to_target_language_prs",
+      "n_raw": 20914,
+      "n_excluded": 12131,
+      "n_final": 8783,
+      "note": "Clean Primary Cohort uncensored-30d PRs filtered to Java/C#/Go/Rust target-language PRs."
+    },
+    "m02_corpus_dedup_pr_loading": {
+      "stage": "m02_corpus_dedup_pr_loading",
+      "n_raw": 28952,
+      "n_excluded": 196,
+      "n_final": 28756,
+      "note": "Raw cross-corpus PR rows deduplicated to unique (repo, pr_number) keys."
+    },
+    "m02_szz_merge_commit_matching": {
+      "stage": "m02_szz_merge_commit_matching",
+      "n_raw": 28756,
+      "n_excluded": 6453,
+      "n_final": 22303,
+      "note": "Deduplicated candidate PRs matched to uncensored-30d first-parent merge commits."
+    },
+    "m05_target_lang_to_within_repo_cox": {
+      "stage": "m05_target_lang_to_within_repo_cox",
+      "n_raw": 8783,
+      "n_excluded": 106,
+      "n_final": 8677,
+      "note": "Target-language uncensored-30d PRs inside paired shared repos evaluated by Stratified Cox PH."
+    }
+  }
+}
